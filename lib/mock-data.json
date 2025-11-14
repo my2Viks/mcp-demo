@@ -1,0 +1,5291 @@
+{
+  "stats": {
+    "totalServers": 23847,
+    "highRiskCount": 2156,
+    "mediumRiskCount": 8734,
+    "lowRiskCount": 12957
+  },
+  "servers": [
+    {
+      "id": "96",
+      "name": "context-protocol-mysql",
+      "githubUrl": "https://github.com/user63/mcp-bridge-circleci",
+      "stars": 134,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T15:41:51.079Z",
+      "overallRisk": "high",
+      "license": "GPL-3.0",
+      "description": "MCP server for jenkins integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 3,
+        "medium": 2,
+        "low": 0,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "angular",
+          "version": "3.3.10",
+          "ecosystem": "cargo",
+          "epssScore": 0.2276324179894353
+        },
+        {
+          "name": "morgan",
+          "version": "6.20.0",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "chalk",
+          "version": "6.19.10",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "51",
+      "name": "mcp-tool-gitlab",
+      "githubUrl": "https://github.com/user47/mcp-bridge-auth",
+      "stars": 140,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T11:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "MIT",
+      "description": "MCP server for linear integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 2,
+        "low": 3,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "winston",
+          "version": "1.20.2",
+          "ecosystem": "cargo",
+          "epssScore": 0.40255373885277634
+        },
+        {
+          "name": "typescript",
+          "version": "8.20.9",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "commander",
+          "version": "2.15.0",
+          "ecosystem": "pip",
+          "epssScore": 0.7098849025594999
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Version Control"
+      ],
+      "technologies": [
+        "Ruby",
+        "Go"
+      ]
+    },
+    {
+      "id": "1",
+      "name": "@modelcontextprotocol/server-slack",
+      "githubUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol-server-kubernetes",
+      "stars": 671,
+      "isOfficial": true,
+      "lastScannedAt": "2025-10-23T04:41:51.078Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for mysql integration and management",
+      "categories": [
+        "Communication",
+        "Productivity"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ],
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "morgan",
+          "version": "8.17.0",
+          "ecosystem": "go"
+        },
+        {
+          "name": "pino",
+          "version": "5.7.0",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "puppeteer",
+          "version": "8.0.6",
+          "ecosystem": "npm",
+          "epssScore": 0.47741902173818457
+        },
+        {
+          "name": "webpack",
+          "version": "8.3.10",
+          "ecosystem": "npm"
+        }
+      ],
+      "verifiedBy": "@modelcontextprotocol"
+    },
+    {
+      "id": "97",
+      "name": "mcp-tool-travis",
+      "githubUrl": "https://github.com/user60/mcp-mongodb",
+      "stars": 117,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T16:41:51.079Z",
+      "overallRisk": "high",
+      "license": "ISC",
+      "description": "MCP server for kafka integration and management",
+      "vulnerabilities": {
+        "critical": 1,
+        "high": 2,
+        "medium": 3,
+        "low": 0,
+        "total": 11
+      },
+      "packages": [
+        {
+          "name": "helmet",
+          "version": "1.0.3",
+          "ecosystem": "go",
+          "epssScore": 0.7115232038947906
+        },
+        {
+          "name": "angular",
+          "version": "3.19.0",
+          "ecosystem": "go"
+        },
+        {
+          "name": "helmet",
+          "version": "1.10.3",
+          "ecosystem": "go"
+        },
+        {
+          "name": "babel",
+          "version": "4.16.5",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "CI/CD"
+      ],
+      "technologies": [
+        "Ruby",
+        "Docker"
+      ]
+    },
+    {
+      "id": "52",
+      "name": "llm-mcp-database",
+      "githubUrl": "https://github.com/user89/context-protocol-filesystem",
+      "stars": 424,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T03:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "ISC",
+      "description": "MCP server for monitoring integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 3,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "react",
+          "version": "4.4.0",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "commander",
+          "version": "4.2.6",
+          "ecosystem": "cargo",
+          "epssScore": 0.5175776669052424
+        },
+        {
+          "name": "winston",
+          "version": "2.6.2",
+          "ecosystem": "go",
+          "epssScore": 0.3101352190919836
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "@modelcontextprotocol/server-circleci",
+      "githubUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol-server-oauth",
+      "stars": 1493,
+      "isOfficial": true,
+      "lastScannedAt": "2025-10-24T07:41:51.078Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for oauth integration and management",
+      "categories": [
+        "DevOps",
+        "CI/CD"
+      ],
+      "technologies": [
+        "Python",
+        "Docker"
+      ],
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 2,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "passport",
+          "version": "3.9.1",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "cypress",
+          "version": "1.18.10",
+          "ecosystem": "cargo",
+          "epssScore": 0.05576951175928194
+        }
+      ],
+      "verifiedBy": "@modelcontextprotocol"
+    },
+    {
+      "id": "98",
+      "name": "@mcp-notion",
+      "githubUrl": "https://github.com/user96/mcp-client-linear",
+      "stars": 464,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T04:41:51.079Z",
+      "overallRisk": "high",
+      "license": "ISC",
+      "description": "MCP server for gitlab integration and management",
+      "vulnerabilities": {
+        "critical": 1,
+        "high": 2,
+        "medium": 3,
+        "low": 1,
+        "total": 7
+      },
+      "packages": [
+        {
+          "name": "passport",
+          "version": "4.1.7",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "pino",
+          "version": "1.20.3",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "chalk",
+          "version": "2.18.6",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Documentation"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "53",
+      "name": "mcp-bridge-docker",
+      "githubUrl": "https://github.com/user76/ai-mcp-aws",
+      "stars": 246,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T06:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "Apache-2.0",
+      "description": "MCP server for jwt integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 3,
+        "low": 2,
+        "total": 4
+      },
+      "packages": [
+        {
+          "name": "commander",
+          "version": "1.16.7",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "cypress",
+          "version": "3.5.5",
+          "ecosystem": "npm",
+          "epssScore": 0.8254435066251461
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "Docker"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "@modelcontextprotocol/server-oauth",
+      "githubUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol-server-jenkins",
+      "stars": 650,
+      "isOfficial": true,
+      "lastScannedAt": "2025-10-24T09:41:51.078Z",
+      "overallRisk": "low",
+      "license": "Apache-2.0",
+      "description": "MCP server for trello integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "sequelize",
+          "version": "3.1.8",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "webpack",
+          "version": "1.4.4",
+          "ecosystem": "cargo",
+          "epssScore": 0.6459196392565619
+        }
+      ],
+      "verifiedBy": "@modelcontextprotocol",
+      "categories": [
+        "Security",
+        "Authentication"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "99",
+      "name": "model-context-kubernetes",
+      "githubUrl": "https://github.com/user99/mcp-client-linear",
+      "stars": 360,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T02:41:51.079Z",
+      "overallRisk": "high",
+      "license": "Apache-2.0",
+      "description": "MCP server for filesystem integration and management",
+      "vulnerabilities": {
+        "critical": 1,
+        "high": 2,
+        "medium": 2,
+        "low": 2,
+        "total": 7
+      },
+      "packages": [
+        {
+          "name": "express",
+          "version": "8.4.5",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "winston",
+          "version": "3.19.1",
+          "ecosystem": "go",
+          "epssScore": 0.4147059183606836
+        },
+        {
+          "name": "apollo",
+          "version": "6.20.3",
+          "ecosystem": "cargo",
+          "epssScore": 0.9076742534791112
+        },
+        {
+          "name": "prisma",
+          "version": "6.19.8",
+          "ecosystem": "npm",
+          "epssScore": 0.25253964132725115
+        },
+        {
+          "name": "chalk",
+          "version": "2.20.4",
+          "ecosystem": "go",
+          "epssScore": 0.2390434089193906
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "54",
+      "name": "@mcp-api",
+      "githubUrl": "https://github.com/user34/context-protocol-analytics",
+      "stars": 293,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T13:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for api integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 2,
+        "low": 3,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "eslint",
+          "version": "3.14.0",
+          "ecosystem": "cargo",
+          "epssScore": 0.6598425554140113
+        },
+        {
+          "name": "react",
+          "version": "3.18.2",
+          "ecosystem": "go",
+          "epssScore": 0.23450561890874488
+        },
+        {
+          "name": "sequelize",
+          "version": "2.6.0",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "typescript",
+          "version": "4.16.0",
+          "ecosystem": "go"
+        },
+        {
+          "name": "chai",
+          "version": "7.17.6",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "@modelcontextprotocol/server-linear",
+      "githubUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol-server-postgres",
+      "stars": 782,
+      "isOfficial": true,
+      "lastScannedAt": "2025-10-24T13:41:51.078Z",
+      "overallRisk": "low",
+      "license": "MIT",
+      "description": "MCP server for jenkins integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 1,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "webpack",
+          "version": "4.7.1",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "cors",
+          "version": "3.14.1",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "morgan",
+          "version": "6.11.3",
+          "ecosystem": "go",
+          "epssScore": 0.19046392398954115
+        },
+        {
+          "name": "commander",
+          "version": "8.16.4",
+          "ecosystem": "go",
+          "epssScore": 0.6717088616863509
+        }
+      ],
+      "verifiedBy": "@modelcontextprotocol",
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "GraphQL"
+      ]
+    },
+    {
+      "id": "100",
+      "name": "@mcp-ansible",
+      "githubUrl": "https://github.com/user71/mcp-postgres",
+      "stars": 147,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T10:41:51.079Z",
+      "overallRisk": "high",
+      "license": "Apache-2.0",
+      "description": "MCP server for ansible integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 4,
+        "medium": 1,
+        "low": 1,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "prisma",
+          "version": "7.7.0",
+          "ecosystem": "npm",
+          "epssScore": 0.522199987665874
+        },
+        {
+          "name": "axios",
+          "version": "2.8.6",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Configuration"
+      ],
+      "technologies": [
+        "Python",
+        "YAML"
+      ]
+    },
+    {
+      "id": "55",
+      "name": "context-protocol-notion",
+      "githubUrl": "https://github.com/user79/model-context-filesystem",
+      "stars": 93,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T12:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for ansible integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 3,
+        "low": 1,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "vue",
+          "version": "7.6.1",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "helmet",
+          "version": "7.18.10",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Documentation"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "@modelcontextprotocol/server-mongodb",
+      "githubUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol-server-analytics",
+      "stars": 768,
+      "isOfficial": true,
+      "lastScannedAt": "2025-10-24T00:41:51.078Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for trello integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 2,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "prettier",
+          "version": "1.18.3",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "webpack",
+          "version": "2.9.3",
+          "ecosystem": "pip",
+          "epssScore": 0.6539873258607889
+        }
+      ],
+      "verifiedBy": "@modelcontextprotocol",
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "101",
+      "name": "mcp-bridge-redis",
+      "githubUrl": "https://github.com/user60/context-protocol-gcp",
+      "stars": 229,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T04:41:51.079Z",
+      "overallRisk": "high",
+      "license": "ISC",
+      "description": "MCP server for mysql integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 3,
+        "medium": 3,
+        "low": 1,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "typescript",
+          "version": "4.20.9",
+          "ecosystem": "go"
+        },
+        {
+          "name": "pino",
+          "version": "4.14.0",
+          "ecosystem": "pip",
+          "epssScore": 0.7390267441016273
+        }
+      ],
+      "categories": [
+        "Database",
+        "Caching"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Redis"
+      ]
+    },
+    {
+      "id": "56",
+      "name": "context-protocol-kubernetes",
+      "githubUrl": "https://github.com/user58/mcp-tool-github",
+      "stars": 146,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T06:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for api integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 2,
+        "low": 2,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "angular",
+          "version": "1.18.0",
+          "ecosystem": "npm",
+          "epssScore": 0.7711450312035905
+        },
+        {
+          "name": "commander",
+          "version": "2.1.5",
+          "ecosystem": "go",
+          "epssScore": 0.40737634613307305
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "mcp-server-circleci",
+      "githubUrl": "https://github.com/modelcontextprotocol/context-protocol-aws",
+      "stars": 1201,
+      "isOfficial": true,
+      "lastScannedAt": "2025-10-22T19:41:51.078Z",
+      "overallRisk": "low",
+      "license": "MIT",
+      "description": "MCP server for elasticsearch integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "pino",
+          "version": "5.19.9",
+          "ecosystem": "cargo",
+          "epssScore": 0.9364952653739287
+        },
+        {
+          "name": "react",
+          "version": "8.20.0",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "passport",
+          "version": "3.15.10",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "lodash",
+          "version": "2.0.3",
+          "ecosystem": "cargo",
+          "epssScore": 0.37769338126110524
+        },
+        {
+          "name": "prettier",
+          "version": "5.18.7",
+          "ecosystem": "pip"
+        }
+      ],
+      "verifiedBy": "@modelcontextprotocol",
+      "categories": [
+        "DevOps",
+        "CI/CD"
+      ],
+      "technologies": [
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "id": "102",
+      "name": "mcp-server-aws",
+      "githubUrl": "https://github.com/user35/modelcontextprotocol-confluence",
+      "stars": 326,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T22:41:51.079Z",
+      "overallRisk": "high",
+      "license": "ISC",
+      "description": "MCP server for kubernetes integration and management",
+      "vulnerabilities": {
+        "critical": 1,
+        "high": 3,
+        "medium": 3,
+        "low": 0,
+        "total": 9
+      },
+      "packages": [
+        {
+          "name": "jest",
+          "version": "4.15.0",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "pino",
+          "version": "2.15.8",
+          "ecosystem": "cargo",
+          "epssScore": 0.9327399546664706
+        },
+        {
+          "name": "helmet",
+          "version": "3.17.8",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Python",
+        "Boto3"
+      ]
+    },
+    {
+      "id": "57",
+      "name": "llm-mcp-kubernetes",
+      "githubUrl": "https://github.com/user98/ai-mcp-postgres",
+      "stars": 159,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T05:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "GPL-3.0",
+      "description": "MCP server for elasticsearch integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 3,
+        "low": 1,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "bcrypt",
+          "version": "2.13.6",
+          "ecosystem": "go",
+          "epssScore": 0.046992866991748115
+        },
+        {
+          "name": "prettier",
+          "version": "1.18.8",
+          "ecosystem": "npm",
+          "epssScore": 0.12247413636294117
+        },
+        {
+          "name": "mongoose",
+          "version": "8.6.6",
+          "ecosystem": "npm",
+          "epssScore": 0.5156345070247869
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "mcp-server-mongodb",
+      "githubUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol-gcp",
+      "stars": 998,
+      "isOfficial": true,
+      "lastScannedAt": "2025-10-22T19:41:51.078Z",
+      "overallRisk": "low",
+      "license": "ISC",
+      "description": "MCP server for ansible integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "chai",
+          "version": "3.15.8",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "prisma",
+          "version": "2.9.10",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "prettier",
+          "version": "8.0.8",
+          "ecosystem": "cargo",
+          "epssScore": 0.9398600164660796
+        },
+        {
+          "name": "cors",
+          "version": "5.11.2",
+          "ecosystem": "npm",
+          "epssScore": 0.39313373027906706
+        }
+      ],
+      "verifiedBy": "@modelcontextprotocol",
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "103",
+      "name": "mcp-client-oauth",
+      "githubUrl": "https://github.com/user1/mcp-bridge-database",
+      "stars": 383,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T02:41:51.079Z",
+      "overallRisk": "high",
+      "license": "Apache-2.0",
+      "description": "MCP server for filesystem integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 4,
+        "medium": 1,
+        "low": 2,
+        "total": 7
+      },
+      "packages": [
+        {
+          "name": "prisma",
+          "version": "4.13.8",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "dotenv",
+          "version": "4.19.6",
+          "ecosystem": "npm",
+          "epssScore": 0.88045666004312
+        },
+        {
+          "name": "express",
+          "version": "3.6.8",
+          "ecosystem": "go"
+        },
+        {
+          "name": "cors",
+          "version": "7.14.4",
+          "ecosystem": "cargo",
+          "epssScore": 0.735887616874416
+        },
+        {
+          "name": "vue",
+          "version": "6.14.0",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Security",
+        "Authentication"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "58",
+      "name": "context-protocol-aws",
+      "githubUrl": "https://github.com/user6/model-context-docker",
+      "stars": 415,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T13:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "Apache-2.0",
+      "description": "MCP server for mongodb integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 1,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "webpack",
+          "version": "1.16.4",
+          "ecosystem": "go"
+        },
+        {
+          "name": "morgan",
+          "version": "3.1.10",
+          "ecosystem": "npm",
+          "epssScore": 0.17495479603400632
+        },
+        {
+          "name": "winston",
+          "version": "5.5.7",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Python",
+        "Boto3"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "mcp-client-monitoring",
+      "githubUrl": "https://github.com/modelcontextprotocol/mcp-tool-api",
+      "stars": 721,
+      "isOfficial": true,
+      "lastScannedAt": "2025-10-24T00:41:51.078Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for linear integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 2
+      },
+      "packages": [
+        {
+          "name": "prettier",
+          "version": "6.0.6",
+          "ecosystem": "cargo",
+          "epssScore": 0.30705950282882033
+        },
+        {
+          "name": "axios",
+          "version": "3.0.5",
+          "ecosystem": "go",
+          "epssScore": 0.7495676558165649
+        },
+        {
+          "name": "vue",
+          "version": "4.9.1",
+          "ecosystem": "npm"
+        }
+      ],
+      "verifiedBy": "@modelcontextprotocol",
+      "categories": [
+        "Observability",
+        "DevOps"
+      ],
+      "technologies": [
+        "Go",
+        "Prometheus"
+      ]
+    },
+    {
+      "id": "104",
+      "name": "@modelcontextprotocol-logging",
+      "githubUrl": "https://github.com/user35/ai-mcp-slack",
+      "stars": 112,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T01:41:51.079Z",
+      "overallRisk": "high",
+      "license": "ISC",
+      "description": "MCP server for travis integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 4,
+        "medium": 2,
+        "low": 1,
+        "total": 7
+      },
+      "packages": [
+        {
+          "name": "eslint",
+          "version": "6.5.9",
+          "ecosystem": "go"
+        },
+        {
+          "name": "graphql",
+          "version": "5.10.5",
+          "ecosystem": "cargo",
+          "epssScore": 0.7309757469673311
+        },
+        {
+          "name": "mocha",
+          "version": "2.16.10",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "Observability",
+        "DevOps"
+      ],
+      "technologies": [
+        "Python",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "59",
+      "name": "llm-mcp-kafka",
+      "githubUrl": "https://github.com/user28/mcp-client-api",
+      "stars": 326,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T02:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for azure integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 1,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "jest",
+          "version": "4.8.9",
+          "ecosystem": "pip",
+          "epssScore": 0.6302251892021988
+        },
+        {
+          "name": "graphql",
+          "version": "1.18.9",
+          "ecosystem": "cargo",
+          "epssScore": 0.43581719165717175
+        },
+        {
+          "name": "cors",
+          "version": "4.9.6",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "chalk",
+          "version": "2.19.0",
+          "ecosystem": "npm",
+          "epssScore": 0.1648493567836314
+        },
+        {
+          "name": "morgan",
+          "version": "8.5.5",
+          "ecosystem": "pip",
+          "epssScore": 0.06740079003336931
+        }
+      ],
+      "categories": [
+        "Data",
+        "Messaging"
+      ],
+      "technologies": [
+        "Java",
+        "Kafka"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "ai-mcp-api",
+      "githubUrl": "https://github.com/modelcontextprotocol/mcp-bridge-auth",
+      "stars": 1422,
+      "isOfficial": true,
+      "lastScannedAt": "2025-10-22T16:41:51.079Z",
+      "overallRisk": "low",
+      "license": "Apache-2.0",
+      "description": "MCP server for aws integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "prettier",
+          "version": "8.12.5",
+          "ecosystem": "go"
+        },
+        {
+          "name": "cypress",
+          "version": "1.9.7",
+          "ecosystem": "pip"
+        }
+      ],
+      "verifiedBy": "@modelcontextprotocol",
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "105",
+      "name": "@modelcontextprotocol-database",
+      "githubUrl": "https://github.com/user81/ai-mcp-logging",
+      "stars": 315,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T15:41:51.079Z",
+      "overallRisk": "high",
+      "license": "ISC",
+      "description": "MCP server for kafka integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 2,
+        "medium": 2,
+        "low": 0,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "vue",
+          "version": "1.15.9",
+          "ecosystem": "pip",
+          "epssScore": 0.9008731225696693
+        },
+        {
+          "name": "mocha",
+          "version": "2.3.5",
+          "ecosystem": "cargo",
+          "epssScore": 0.672787690738358
+        },
+        {
+          "name": "chai",
+          "version": "4.1.10",
+          "ecosystem": "cargo",
+          "epssScore": 0.24572279113801648
+        },
+        {
+          "name": "puppeteer",
+          "version": "4.17.8",
+          "ecosystem": "npm",
+          "epssScore": 0.4595577926285333
+        },
+        {
+          "name": "cypress",
+          "version": "3.18.10",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "60",
+      "name": "mcp-tool-kubernetes",
+      "githubUrl": "https://github.com/user19/mcp-trello",
+      "stars": 404,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T21:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "GPL-3.0",
+      "description": "MCP server for discord integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 4,
+        "low": 1,
+        "total": 9
+      },
+      "packages": [
+        {
+          "name": "morgan",
+          "version": "6.7.0",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "jest",
+          "version": "6.14.9",
+          "ecosystem": "go"
+        },
+        {
+          "name": "webpack",
+          "version": "1.4.1",
+          "ecosystem": "npm",
+          "epssScore": 0.45755706716330363
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "model-context-trello",
+      "githubUrl": "https://github.com/modelcontextprotocol/model-context-rabbitmq",
+      "stars": 1157,
+      "isOfficial": true,
+      "lastScannedAt": "2025-10-22T14:41:51.079Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for docker integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 2
+      },
+      "packages": [
+        {
+          "name": "lodash",
+          "version": "5.18.10",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "mocha",
+          "version": "7.18.8",
+          "ecosystem": "cargo",
+          "epssScore": 0.032595773415822815
+        }
+      ],
+      "verifiedBy": "@modelcontextprotocol",
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "106",
+      "name": "context-protocol-auth",
+      "githubUrl": "https://github.com/user74/ai-mcp-ansible",
+      "stars": 272,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T11:41:51.079Z",
+      "overallRisk": "high",
+      "license": "MIT",
+      "description": "MCP server for logging integration and management",
+      "vulnerabilities": {
+        "critical": 1,
+        "high": 5,
+        "medium": 2,
+        "low": 1,
+        "total": 7
+      },
+      "packages": [
+        {
+          "name": "dotenv",
+          "version": "5.16.9",
+          "ecosystem": "cargo",
+          "epssScore": 0.24760070512779456
+        },
+        {
+          "name": "prettier",
+          "version": "4.11.8",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "helmet",
+          "version": "2.13.6",
+          "ecosystem": "pip",
+          "epssScore": 0.7128139516687327
+        },
+        {
+          "name": "mongoose",
+          "version": "1.12.9",
+          "ecosystem": "pip",
+          "epssScore": 0.9163912932979144
+        },
+        {
+          "name": "mongoose",
+          "version": "5.2.9",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Security",
+        "Authentication"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "61",
+      "name": "mcp-tool-jwt",
+      "githubUrl": "https://github.com/user4/context-protocol-rabbitmq",
+      "stars": 324,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T16:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for oauth integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 3,
+        "low": 2,
+        "total": 9
+      },
+      "packages": [
+        {
+          "name": "babel",
+          "version": "8.12.4",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "passport",
+          "version": "5.3.1",
+          "ecosystem": "go"
+        },
+        {
+          "name": "winston",
+          "version": "8.5.8",
+          "ecosystem": "pip",
+          "epssScore": 0.0988178370170448
+        },
+        {
+          "name": "pino",
+          "version": "2.5.10",
+          "ecosystem": "go"
+        },
+        {
+          "name": "dotenv",
+          "version": "5.14.5",
+          "ecosystem": "go",
+          "epssScore": 0.43781828300614023
+        }
+      ],
+      "categories": [
+        "Security",
+        "Authentication"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "mcp-client-monitoring",
+      "githubUrl": "https://github.com/user34/mcp-jwt",
+      "stars": 335,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T14:41:51.079Z",
+      "overallRisk": "low",
+      "license": "MIT",
+      "description": "MCP server for azure integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "sinon",
+          "version": "3.12.4",
+          "ecosystem": "pip",
+          "epssScore": 0.30362663344702256
+        },
+        {
+          "name": "lodash",
+          "version": "6.17.0",
+          "ecosystem": "go",
+          "epssScore": 0.2822498329637024
+        }
+      ],
+      "categories": [
+        "Observability",
+        "DevOps"
+      ],
+      "technologies": [
+        "Go",
+        "Prometheus"
+      ]
+    },
+    {
+      "id": "107",
+      "name": "ai-mcp-azure",
+      "githubUrl": "https://github.com/user63/mcp-server-analytics",
+      "stars": 498,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T16:41:51.079Z",
+      "overallRisk": "high",
+      "license": "MIT",
+      "description": "MCP server for github integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 5,
+        "medium": 1,
+        "low": 1,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "prettier",
+          "version": "3.16.1",
+          "ecosystem": "pip",
+          "epssScore": 0.6903056380878355
+        },
+        {
+          "name": "graphql",
+          "version": "7.7.8",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "62",
+      "name": "@mcp-ansible",
+      "githubUrl": "https://github.com/user51/mcp-circleci",
+      "stars": 447,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T21:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "MIT",
+      "description": "MCP server for auth integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 3,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "axios",
+          "version": "4.8.6",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "graphql",
+          "version": "3.2.5",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "graphql",
+          "version": "2.0.3",
+          "ecosystem": "npm",
+          "epssScore": 0.25219072437279333
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Configuration"
+      ],
+      "technologies": [
+        "Python",
+        "YAML"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "ai-mcp-aws",
+      "githubUrl": "https://github.com/user67/mcp-client-gitlab",
+      "stars": 128,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T03:41:51.079Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for oauth integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 2,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "typescript",
+          "version": "2.16.1",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "cors",
+          "version": "6.10.0",
+          "ecosystem": "go",
+          "epssScore": 0.059122718337266796
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Python",
+        "Boto3"
+      ]
+    },
+    {
+      "id": "108",
+      "name": "mcp-bridge-postgres",
+      "githubUrl": "https://github.com/user89/mcp-analytics",
+      "stars": 350,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T17:41:51.079Z",
+      "overallRisk": "high",
+      "license": "MIT",
+      "description": "MCP server for api integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 4,
+        "medium": 3,
+        "low": 2,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "graphql",
+          "version": "5.2.9",
+          "ecosystem": "go",
+          "epssScore": 0.5472644955457853
+        },
+        {
+          "name": "passport",
+          "version": "5.7.0",
+          "ecosystem": "go"
+        },
+        {
+          "name": "graphql",
+          "version": "7.3.0",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "prisma",
+          "version": "6.14.5",
+          "ecosystem": "go"
+        },
+        {
+          "name": "apollo",
+          "version": "7.19.7",
+          "ecosystem": "cargo",
+          "epssScore": 0.13117794331804755
+        }
+      ],
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "63",
+      "name": "model-context-mongodb",
+      "githubUrl": "https://github.com/user88/model-context-kubernetes",
+      "stars": 368,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T05:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "GPL-3.0",
+      "description": "MCP server for logging integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 4,
+        "low": 2,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "sequelize",
+          "version": "8.17.6",
+          "ecosystem": "go"
+        },
+        {
+          "name": "angular",
+          "version": "4.6.10",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "mcp-tool-confluence",
+      "githubUrl": "https://github.com/user99/mcp-redis",
+      "stars": 243,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T00:41:51.079Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for slack integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "lodash",
+          "version": "4.2.7",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "commander",
+          "version": "5.14.3",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Documentation"
+      ],
+      "technologies": [
+        "Java",
+        "Spring"
+      ]
+    },
+    {
+      "id": "109",
+      "name": "mcp-bridge-trello",
+      "githubUrl": "https://github.com/user44/mcp-server-kubernetes",
+      "stars": 224,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T13:41:51.079Z",
+      "overallRisk": "high",
+      "license": "Apache-2.0",
+      "description": "MCP server for logging integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 2,
+        "medium": 3,
+        "low": 2,
+        "total": 7
+      },
+      "packages": [
+        {
+          "name": "chai",
+          "version": "1.1.9",
+          "ecosystem": "pip",
+          "epssScore": 0.23274398486467718
+        },
+        {
+          "name": "prisma",
+          "version": "1.4.6",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "64",
+      "name": "model-context-mysql",
+      "githubUrl": "https://github.com/user77/mcp-bridge-kubernetes",
+      "stars": 367,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T07:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "GPL-3.0",
+      "description": "MCP server for travis integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 3,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "webpack",
+          "version": "5.15.2",
+          "ecosystem": "pip",
+          "epssScore": 0.6439064352161226
+        },
+        {
+          "name": "prettier",
+          "version": "4.1.4",
+          "ecosystem": "pip",
+          "epssScore": 0.1737160867633831
+        },
+        {
+          "name": "helmet",
+          "version": "6.6.4",
+          "ecosystem": "npm",
+          "epssScore": 0.6708407806556661
+        },
+        {
+          "name": "babel",
+          "version": "1.18.10",
+          "ecosystem": "go",
+          "epssScore": 0.7529585624394063
+        },
+        {
+          "name": "chai",
+          "version": "7.1.2",
+          "ecosystem": "pip",
+          "epssScore": 0.17406181746177982
+        }
+      ],
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "@modelcontextprotocol-ansible",
+      "githubUrl": "https://github.com/user97/llm-mcp-trello",
+      "stars": 181,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T20:41:51.079Z",
+      "overallRisk": "low",
+      "license": "MIT",
+      "description": "MCP server for discord integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 1,
+        "total": 2
+      },
+      "packages": [
+        {
+          "name": "winston",
+          "version": "3.4.5",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "helmet",
+          "version": "7.20.2",
+          "ecosystem": "go",
+          "epssScore": 0.13187102811558823
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Configuration"
+      ],
+      "technologies": [
+        "Python",
+        "YAML"
+      ]
+    },
+    {
+      "id": "110",
+      "name": "ai-mcp-aws",
+      "githubUrl": "https://github.com/user4/modelcontextprotocol-monitoring",
+      "stars": 464,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T12:41:51.079Z",
+      "overallRisk": "high",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for ansible integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 3,
+        "medium": 3,
+        "low": 0,
+        "total": 12
+      },
+      "packages": [
+        {
+          "name": "pino",
+          "version": "6.17.1",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "typescript",
+          "version": "8.8.3",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Python",
+        "Boto3"
+      ]
+    },
+    {
+      "id": "65",
+      "name": "@modelcontextprotocol-elasticsearch",
+      "githubUrl": "https://github.com/user59/mcp-bridge-oauth",
+      "stars": 481,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T14:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "MIT",
+      "description": "MCP server for terraform integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 3,
+        "low": 1,
+        "total": 7
+      },
+      "packages": [
+        {
+          "name": "chai",
+          "version": "4.4.9",
+          "ecosystem": "go"
+        },
+        {
+          "name": "chalk",
+          "version": "7.2.0",
+          "ecosystem": "cargo",
+          "epssScore": 0.6781467351860369
+        },
+        {
+          "name": "passport",
+          "version": "4.15.8",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "morgan",
+          "version": "4.17.7",
+          "ecosystem": "npm",
+          "epssScore": 0.25104304945653844
+        },
+        {
+          "name": "passport",
+          "version": "8.3.1",
+          "ecosystem": "npm",
+          "epssScore": 0.8160864617300957
+        }
+      ],
+      "categories": [
+        "Database",
+        "Search"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "mcp-server-jwt",
+      "githubUrl": "https://github.com/user36/mcp-tool-ansible",
+      "stars": 262,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T00:41:51.079Z",
+      "overallRisk": "low",
+      "license": "Apache-2.0",
+      "description": "MCP server for jira integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 1,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "jsonwebtoken",
+          "version": "5.8.6",
+          "ecosystem": "go",
+          "epssScore": 0.13386797451691676
+        },
+        {
+          "name": "apollo",
+          "version": "2.5.5",
+          "ecosystem": "pip",
+          "epssScore": 0.585683402709444
+        },
+        {
+          "name": "jsonwebtoken",
+          "version": "7.10.3",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Security",
+        "Authentication"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "111",
+      "name": "mcp-bridge-api",
+      "githubUrl": "https://github.com/user68/model-context-oauth",
+      "stars": 361,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T02:41:51.079Z",
+      "overallRisk": "high",
+      "license": "MIT",
+      "description": "MCP server for circleci integration and management",
+      "vulnerabilities": {
+        "critical": 1,
+        "high": 5,
+        "medium": 2,
+        "low": 2,
+        "total": 10
+      },
+      "packages": [
+        {
+          "name": "chai",
+          "version": "1.17.3",
+          "ecosystem": "pip",
+          "epssScore": 0.46841613433583856
+        },
+        {
+          "name": "mongoose",
+          "version": "4.12.6",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "66",
+      "name": "llm-mcp-linear",
+      "githubUrl": "https://github.com/user72/ai-mcp-discord",
+      "stars": 393,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T07:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "GPL-3.0",
+      "description": "MCP server for monitoring integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 3,
+        "low": 3,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "sinon",
+          "version": "7.15.8",
+          "ecosystem": "npm",
+          "epssScore": 0.037206171227342856
+        },
+        {
+          "name": "cypress",
+          "version": "1.13.0",
+          "ecosystem": "go",
+          "epssScore": 0.42640860503454675
+        },
+        {
+          "name": "sequelize",
+          "version": "6.6.9",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "eslint",
+          "version": "4.2.3",
+          "ecosystem": "pip",
+          "epssScore": 0.0671425909461624
+        },
+        {
+          "name": "webpack",
+          "version": "6.17.7",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "GraphQL"
+      ]
+    },
+    {
+      "id": "16",
+      "name": "mcp-server-gitlab",
+      "githubUrl": "https://github.com/user50/model-context-jenkins",
+      "stars": 32,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T19:41:51.079Z",
+      "overallRisk": "low",
+      "license": "Apache-2.0",
+      "description": "MCP server for kubernetes integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 2,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "chai",
+          "version": "1.15.10",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "eslint",
+          "version": "8.7.9",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "pino",
+          "version": "6.14.6",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Version Control"
+      ],
+      "technologies": [
+        "Ruby",
+        "Go"
+      ]
+    },
+    {
+      "id": "112",
+      "name": "mcp-tool-rabbitmq",
+      "githubUrl": "https://github.com/user54/ai-mcp-kubernetes",
+      "stars": 315,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T00:41:51.079Z",
+      "overallRisk": "high",
+      "license": "Apache-2.0",
+      "description": "MCP server for jenkins integration and management",
+      "vulnerabilities": {
+        "critical": 1,
+        "high": 4,
+        "medium": 3,
+        "low": 2,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "mongoose",
+          "version": "5.19.7",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "sinon",
+          "version": "1.19.1",
+          "ecosystem": "npm",
+          "epssScore": 0.2702976446518185
+        }
+      ],
+      "categories": [
+        "Data",
+        "Messaging"
+      ],
+      "technologies": [
+        "Python",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "id": "67",
+      "name": "@modelcontextprotocol-jira",
+      "githubUrl": "https://github.com/user34/llm-mcp-database",
+      "stars": 75,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T16:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "Apache-2.0",
+      "description": "MCP server for kubernetes integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 4,
+        "low": 2,
+        "total": 4
+      },
+      "packages": [
+        {
+          "name": "eslint",
+          "version": "7.7.3",
+          "ecosystem": "go"
+        },
+        {
+          "name": "axios",
+          "version": "7.5.1",
+          "ecosystem": "go"
+        },
+        {
+          "name": "mongoose",
+          "version": "7.19.8",
+          "ecosystem": "go",
+          "epssScore": 0.8451266850056472
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "17",
+      "name": "mcp-bridge-elasticsearch",
+      "githubUrl": "https://github.com/user42/mcp-kubernetes",
+      "stars": 494,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T15:41:51.079Z",
+      "overallRisk": "low",
+      "license": "ISC",
+      "description": "MCP server for auth integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "passport",
+          "version": "2.0.0",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "vue",
+          "version": "4.0.6",
+          "ecosystem": "go"
+        },
+        {
+          "name": "cors",
+          "version": "3.18.5",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "axios",
+          "version": "5.0.5",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Search"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "113",
+      "name": "@mcp-jenkins",
+      "githubUrl": "https://github.com/user16/mcp-client-ansible",
+      "stars": 386,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T14:41:51.079Z",
+      "overallRisk": "high",
+      "license": "Apache-2.0",
+      "description": "MCP server for terraform integration and management",
+      "vulnerabilities": {
+        "critical": 2,
+        "high": 3,
+        "medium": 3,
+        "low": 2,
+        "total": 9
+      },
+      "packages": [
+        {
+          "name": "prisma",
+          "version": "7.19.1",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "babel",
+          "version": "5.13.4",
+          "ecosystem": "go",
+          "epssScore": 0.7923354992135878
+        },
+        {
+          "name": "chai",
+          "version": "7.7.8",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "CI/CD"
+      ],
+      "technologies": [
+        "Java",
+        "Groovy"
+      ]
+    },
+    {
+      "id": "68",
+      "name": "@modelcontextprotocol-terraform",
+      "githubUrl": "https://github.com/user82/modelcontextprotocol-kubernetes",
+      "stars": 67,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T02:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "MIT",
+      "description": "MCP server for notion integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 1,
+        "total": 7
+      },
+      "packages": [
+        {
+          "name": "eslint",
+          "version": "5.8.0",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "sequelize",
+          "version": "2.8.9",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "puppeteer",
+          "version": "4.18.2",
+          "ecosystem": "cargo",
+          "epssScore": 0.4409012610792877
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "HCL"
+      ]
+    },
+    {
+      "id": "18",
+      "name": "@modelcontextprotocol-redis",
+      "githubUrl": "https://github.com/user30/ai-mcp-ansible",
+      "stars": 229,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T01:41:51.079Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for mongodb integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "mocha",
+          "version": "6.13.5",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "winston",
+          "version": "3.9.8",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "graphql",
+          "version": "1.7.1",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "mocha",
+          "version": "5.1.7",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Caching"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Redis"
+      ]
+    },
+    {
+      "id": "114",
+      "name": "mcp-client-api",
+      "githubUrl": "https://github.com/user43/model-context-kafka",
+      "stars": 235,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T22:41:51.079Z",
+      "overallRisk": "high",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for trello integration and management",
+      "vulnerabilities": {
+        "critical": 3,
+        "high": 3,
+        "medium": 3,
+        "low": 0,
+        "total": 10
+      },
+      "packages": [
+        {
+          "name": "webpack",
+          "version": "8.8.6",
+          "ecosystem": "pip",
+          "epssScore": 0.06859784296119775
+        },
+        {
+          "name": "express",
+          "version": "6.16.0",
+          "ecosystem": "go"
+        },
+        {
+          "name": "chalk",
+          "version": "1.19.6",
+          "ecosystem": "npm",
+          "epssScore": 0.48247794081421314
+        },
+        {
+          "name": "chai",
+          "version": "2.13.9",
+          "ecosystem": "npm",
+          "epssScore": 0.6665001658849046
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "69",
+      "name": "mcp-bridge-travis",
+      "githubUrl": "https://github.com/user47/llm-mcp-trello",
+      "stars": 273,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T01:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for redis integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 4,
+        "low": 3,
+        "total": 4
+      },
+      "packages": [
+        {
+          "name": "cypress",
+          "version": "7.20.6",
+          "ecosystem": "cargo",
+          "epssScore": 0.05159073737567527
+        },
+        {
+          "name": "puppeteer",
+          "version": "2.16.3",
+          "ecosystem": "cargo",
+          "epssScore": 0.6825416997857101
+        },
+        {
+          "name": "pino",
+          "version": "8.11.10",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "jsonwebtoken",
+          "version": "6.13.9",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "CI/CD"
+      ],
+      "technologies": [
+        "Ruby",
+        "Docker"
+      ]
+    },
+    {
+      "id": "19",
+      "name": "mcp-bridge-mongodb",
+      "githubUrl": "https://github.com/user80/context-protocol-logging",
+      "stars": 149,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T04:41:51.079Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for auth integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "mongoose",
+          "version": "8.17.3",
+          "ecosystem": "npm",
+          "epssScore": 0.6550363372590031
+        },
+        {
+          "name": "puppeteer",
+          "version": "4.9.8",
+          "ecosystem": "pip",
+          "epssScore": 0.9088050034402517
+        },
+        {
+          "name": "lodash",
+          "version": "1.10.10",
+          "ecosystem": "go",
+          "epssScore": 0.8810822648406857
+        },
+        {
+          "name": "passport",
+          "version": "7.0.1",
+          "ecosystem": "pip",
+          "epssScore": 0.8560863252617785
+        }
+      ],
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "115",
+      "name": "mcp-server-notion",
+      "githubUrl": "https://github.com/user2/mcp-bridge-api",
+      "stars": 189,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T08:41:51.079Z",
+      "overallRisk": "high",
+      "license": "MIT",
+      "description": "MCP server for oauth integration and management",
+      "vulnerabilities": {
+        "critical": 3,
+        "high": 2,
+        "medium": 3,
+        "low": 2,
+        "total": 11
+      },
+      "packages": [
+        {
+          "name": "winston",
+          "version": "8.8.1",
+          "ecosystem": "pip",
+          "epssScore": 0.5687206571951601
+        },
+        {
+          "name": "jsonwebtoken",
+          "version": "7.14.6",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "babel",
+          "version": "5.2.7",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Documentation"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "70",
+      "name": "mcp-server-auth",
+      "githubUrl": "https://github.com/user41/context-protocol-oauth",
+      "stars": 408,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T17:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for jwt integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 4,
+        "low": 3,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "passport",
+          "version": "4.14.1",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "commander",
+          "version": "3.10.8",
+          "ecosystem": "pip",
+          "epssScore": 0.9471172567105045
+        },
+        {
+          "name": "helmet",
+          "version": "1.1.0",
+          "ecosystem": "go"
+        },
+        {
+          "name": "prettier",
+          "version": "5.19.3",
+          "ecosystem": "pip",
+          "epssScore": 0.23370773824274366
+        }
+      ],
+      "categories": [
+        "Security",
+        "Authentication"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "20",
+      "name": "mcp-server-ansible",
+      "githubUrl": "https://github.com/user7/model-context-filesystem",
+      "stars": 435,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T23:41:51.079Z",
+      "overallRisk": "low",
+      "license": "ISC",
+      "description": "MCP server for slack integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 2
+      },
+      "packages": [
+        {
+          "name": "pino",
+          "version": "7.15.2",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "jest",
+          "version": "2.16.8",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "react",
+          "version": "2.18.7",
+          "ecosystem": "go"
+        },
+        {
+          "name": "jsonwebtoken",
+          "version": "3.8.9",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Configuration"
+      ],
+      "technologies": [
+        "Python",
+        "YAML"
+      ]
+    },
+    {
+      "id": "71",
+      "name": "model-context-docker",
+      "githubUrl": "https://github.com/user10/mcp-tool-database",
+      "stars": 490,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T05:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "Apache-2.0",
+      "description": "MCP server for auth integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 4,
+        "low": 3,
+        "total": 9
+      },
+      "packages": [
+        {
+          "name": "sequelize",
+          "version": "7.2.2",
+          "ecosystem": "npm",
+          "epssScore": 0.3415816717772952
+        },
+        {
+          "name": "react",
+          "version": "8.18.10",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "prettier",
+          "version": "2.1.1",
+          "ecosystem": "go",
+          "epssScore": 0.0057458277210592264
+        },
+        {
+          "name": "react",
+          "version": "1.9.0",
+          "ecosystem": "pip",
+          "epssScore": 0.12429120915285015
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "Docker"
+      ]
+    },
+    {
+      "id": "21",
+      "name": "@modelcontextprotocol-database",
+      "githubUrl": "https://github.com/user30/mcp-server-auth",
+      "stars": 152,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T12:41:51.079Z",
+      "overallRisk": "low",
+      "license": "ISC",
+      "description": "MCP server for trello integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "express",
+          "version": "3.19.1",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "vue",
+          "version": "8.16.5",
+          "ecosystem": "npm",
+          "epssScore": 0.8494851091089122
+        },
+        {
+          "name": "dotenv",
+          "version": "1.6.2",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "chai",
+          "version": "6.8.3",
+          "ecosystem": "go",
+          "epssScore": 0.8655505255946652
+        },
+        {
+          "name": "sequelize",
+          "version": "6.10.1",
+          "ecosystem": "pip",
+          "epssScore": 0.6346396288040349
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "72",
+      "name": "model-context-postgres",
+      "githubUrl": "https://github.com/user64/modelcontextprotocol-jira",
+      "stars": 19,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T01:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "Apache-2.0",
+      "description": "MCP server for terraform integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 4,
+        "low": 3,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "sequelize",
+          "version": "8.20.3",
+          "ecosystem": "cargo",
+          "epssScore": 0.2258713917146712
+        },
+        {
+          "name": "passport",
+          "version": "3.20.3",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "mongoose",
+          "version": "2.3.9",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "pino",
+          "version": "2.0.1",
+          "ecosystem": "go",
+          "epssScore": 0.5138617547183093
+        }
+      ],
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "22",
+      "name": "@modelcontextprotocol-database",
+      "githubUrl": "https://github.com/user66/ai-mcp-gitlab",
+      "stars": 13,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T05:41:51.079Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for linear integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 2
+      },
+      "packages": [
+        {
+          "name": "eslint",
+          "version": "4.14.10",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "angular",
+          "version": "7.6.4",
+          "ecosystem": "cargo",
+          "epssScore": 0.6554445216723033
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "73",
+      "name": "mcp-tool-database",
+      "githubUrl": "https://github.com/user82/mcp-tool-oauth",
+      "stars": 83,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T15:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "GPL-3.0",
+      "description": "MCP server for api integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 3,
+        "low": 3,
+        "total": 4
+      },
+      "packages": [
+        {
+          "name": "commander",
+          "version": "4.9.3",
+          "ecosystem": "pip",
+          "epssScore": 0.31508569700970557
+        },
+        {
+          "name": "puppeteer",
+          "version": "3.12.8",
+          "ecosystem": "go"
+        },
+        {
+          "name": "lodash",
+          "version": "4.11.1",
+          "ecosystem": "go"
+        },
+        {
+          "name": "babel",
+          "version": "8.6.0",
+          "ecosystem": "pip",
+          "epssScore": 0.5681393852469075
+        },
+        {
+          "name": "mocha",
+          "version": "4.2.0",
+          "ecosystem": "pip",
+          "epssScore": 0.19939163997175613
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "23",
+      "name": "context-protocol-api",
+      "githubUrl": "https://github.com/user50/model-context-gcp",
+      "stars": 212,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T13:41:51.079Z",
+      "overallRisk": "low",
+      "license": "ISC",
+      "description": "MCP server for notion integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 2,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "cypress",
+          "version": "8.6.2",
+          "ecosystem": "pip",
+          "epssScore": 0.523412326603902
+        },
+        {
+          "name": "angular",
+          "version": "8.2.1",
+          "ecosystem": "cargo",
+          "epssScore": 0.7153820205943042
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "74",
+      "name": "llm-mcp-trello",
+      "githubUrl": "https://github.com/user27/mcp-tool-docker",
+      "stars": 482,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T05:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "GPL-3.0",
+      "description": "MCP server for logging integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 3,
+        "low": 2,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "helmet",
+          "version": "1.6.2",
+          "ecosystem": "go",
+          "epssScore": 0.537061228743981
+        },
+        {
+          "name": "puppeteer",
+          "version": "4.10.9",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "24",
+      "name": "mcp-client-redis",
+      "githubUrl": "https://github.com/user63/llm-mcp-confluence",
+      "stars": 213,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T20:41:51.079Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for auth integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 2,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "graphql",
+          "version": "7.2.4",
+          "ecosystem": "go"
+        },
+        {
+          "name": "vue",
+          "version": "7.14.0",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Caching"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Redis"
+      ]
+    },
+    {
+      "id": "75",
+      "name": "mcp-tool-rabbitmq",
+      "githubUrl": "https://github.com/user55/mcp-bridge-travis",
+      "stars": 317,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T00:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "Apache-2.0",
+      "description": "MCP server for aws integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 4,
+        "low": 1,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "express",
+          "version": "5.11.9",
+          "ecosystem": "npm",
+          "epssScore": 0.3418401922441619
+        },
+        {
+          "name": "chalk",
+          "version": "1.0.10",
+          "ecosystem": "cargo",
+          "epssScore": 0.12095045149781178
+        },
+        {
+          "name": "puppeteer",
+          "version": "2.15.5",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Data",
+        "Messaging"
+      ],
+      "technologies": [
+        "Python",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "id": "25",
+      "name": "@modelcontextprotocol-mongodb",
+      "githubUrl": "https://github.com/user50/context-protocol-kubernetes",
+      "stars": 96,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T08:41:51.079Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for confluence integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 1,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "helmet",
+          "version": "1.15.5",
+          "ecosystem": "pip",
+          "epssScore": 0.7556641312927099
+        },
+        {
+          "name": "cypress",
+          "version": "5.2.6",
+          "ecosystem": "cargo",
+          "epssScore": 0.25663163330614097
+        }
+      ],
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "76",
+      "name": "mcp-server-jwt",
+      "githubUrl": "https://github.com/user43/mcp-client-kafka",
+      "stars": 116,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T01:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "MIT",
+      "description": "MCP server for aws integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 4,
+        "low": 2,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "mocha",
+          "version": "8.12.1",
+          "ecosystem": "npm",
+          "epssScore": 0.6847163586040353
+        },
+        {
+          "name": "dotenv",
+          "version": "6.1.6",
+          "ecosystem": "cargo",
+          "epssScore": 0.48289910220083165
+        },
+        {
+          "name": "commander",
+          "version": "2.18.0",
+          "ecosystem": "cargo",
+          "epssScore": 0.5277835225140877
+        }
+      ],
+      "categories": [
+        "Security",
+        "Authentication"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "26",
+      "name": "@modelcontextprotocol-jira",
+      "githubUrl": "https://github.com/user39/modelcontextprotocol-redis",
+      "stars": 284,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T21:41:51.079Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for azure integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "express",
+          "version": "5.7.5",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "cors",
+          "version": "1.11.5",
+          "ecosystem": "cargo",
+          "epssScore": 0.3747084525450437
+        },
+        {
+          "name": "jsonwebtoken",
+          "version": "8.15.4",
+          "ecosystem": "cargo",
+          "epssScore": 0.8195955611906073
+        },
+        {
+          "name": "webpack",
+          "version": "7.9.5",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "angular",
+          "version": "8.16.9",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "77",
+      "name": "mcp-tool-ansible",
+      "githubUrl": "https://github.com/user69/ai-mcp-api",
+      "stars": 492,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T01:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "MIT",
+      "description": "MCP server for github integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 3,
+        "low": 1,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "babel",
+          "version": "8.16.0",
+          "ecosystem": "go",
+          "epssScore": 0.02902592710141065
+        },
+        {
+          "name": "axios",
+          "version": "4.7.5",
+          "ecosystem": "npm",
+          "epssScore": 0.6137448146004383
+        },
+        {
+          "name": "react",
+          "version": "3.14.4",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Configuration"
+      ],
+      "technologies": [
+        "Python",
+        "YAML"
+      ]
+    },
+    {
+      "id": "27",
+      "name": "llm-mcp-docker",
+      "githubUrl": "https://github.com/user41/model-context-jira",
+      "stars": 133,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T23:41:51.079Z",
+      "overallRisk": "low",
+      "license": "MIT",
+      "description": "MCP server for elasticsearch integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "dotenv",
+          "version": "3.18.9",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "sequelize",
+          "version": "2.11.2",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "prisma",
+          "version": "7.0.8",
+          "ecosystem": "go",
+          "epssScore": 0.1928667634000515
+        },
+        {
+          "name": "winston",
+          "version": "3.6.10",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "graphql",
+          "version": "4.4.3",
+          "ecosystem": "pip",
+          "epssScore": 0.5517373371914623
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "Docker"
+      ]
+    },
+    {
+      "id": "78",
+      "name": "context-protocol-trello",
+      "githubUrl": "https://github.com/user16/mcp-client-oauth",
+      "stars": 405,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T19:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for jwt integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 1,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "pino",
+          "version": "3.14.6",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "express",
+          "version": "7.7.4",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "28",
+      "name": "@modelcontextprotocol-redis",
+      "githubUrl": "https://github.com/user86/context-protocol-api",
+      "stars": 26,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T03:41:51.079Z",
+      "overallRisk": "low",
+      "license": "Apache-2.0",
+      "description": "MCP server for gitlab integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "dotenv",
+          "version": "6.3.6",
+          "ecosystem": "pip",
+          "epssScore": 0.36617758513546644
+        },
+        {
+          "name": "apollo",
+          "version": "2.5.4",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Caching"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Redis"
+      ]
+    },
+    {
+      "id": "79",
+      "name": "model-context-jenkins",
+      "githubUrl": "https://github.com/user7/mcp-tool-kubernetes",
+      "stars": 407,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T10:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "Apache-2.0",
+      "description": "MCP server for ansible integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 3,
+        "low": 2,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "pino",
+          "version": "3.10.1",
+          "ecosystem": "pip",
+          "epssScore": 0.527128170520803
+        },
+        {
+          "name": "typescript",
+          "version": "4.18.4",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "angular",
+          "version": "4.16.6",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "CI/CD"
+      ],
+      "technologies": [
+        "Java",
+        "Groovy"
+      ]
+    },
+    {
+      "id": "29",
+      "name": "@mcp-discord",
+      "githubUrl": "https://github.com/user26/mcp-server-trello",
+      "stars": 492,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T15:41:51.079Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for kubernetes integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 1,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "react",
+          "version": "2.20.2",
+          "ecosystem": "go"
+        },
+        {
+          "name": "cypress",
+          "version": "1.6.7",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "cypress",
+          "version": "5.6.8",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "Communication",
+        "Productivity"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "80",
+      "name": "llm-mcp-discord",
+      "githubUrl": "https://github.com/user67/mcp-client-circleci",
+      "stars": 163,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T14:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "GPL-3.0",
+      "description": "MCP server for redis integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 4,
+        "low": 3,
+        "total": 7
+      },
+      "packages": [
+        {
+          "name": "commander",
+          "version": "4.20.7",
+          "ecosystem": "pip",
+          "epssScore": 0.666896414692793
+        },
+        {
+          "name": "babel",
+          "version": "4.3.3",
+          "ecosystem": "cargo",
+          "epssScore": 0.8747386581552453
+        },
+        {
+          "name": "commander",
+          "version": "6.10.6",
+          "ecosystem": "go",
+          "epssScore": 0.10443797051243953
+        },
+        {
+          "name": "angular",
+          "version": "2.16.5",
+          "ecosystem": "npm",
+          "epssScore": 0.36890157088952785
+        }
+      ],
+      "categories": [
+        "Communication",
+        "Productivity"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "30",
+      "name": "ai-mcp-elasticsearch",
+      "githubUrl": "https://github.com/user27/mcp-tool-api",
+      "stars": 208,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T07:41:51.079Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for terraform integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 2
+      },
+      "packages": [
+        {
+          "name": "dotenv",
+          "version": "2.11.7",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "apollo",
+          "version": "3.18.4",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Search"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "81",
+      "name": "mcp-client-jenkins",
+      "githubUrl": "https://github.com/user67/mcp-tool-analytics",
+      "stars": 492,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T06:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "ISC",
+      "description": "MCP server for jira integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 4,
+        "low": 1,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "mocha",
+          "version": "4.0.3",
+          "ecosystem": "pip",
+          "epssScore": 0.31558084695557176
+        },
+        {
+          "name": "commander",
+          "version": "8.14.1",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "CI/CD"
+      ],
+      "technologies": [
+        "Java",
+        "Groovy"
+      ]
+    },
+    {
+      "id": "31",
+      "name": "mcp-server-trello",
+      "githubUrl": "https://github.com/user5/mcp-monitoring",
+      "stars": 303,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T19:41:51.079Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for jwt integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 2,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "express",
+          "version": "5.20.7",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "axios",
+          "version": "5.10.2",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "helmet",
+          "version": "2.20.7",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "82",
+      "name": "mcp-client-postgres",
+      "githubUrl": "https://github.com/user72/model-context-redis",
+      "stars": 324,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T23:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "ISC",
+      "description": "MCP server for mongodb integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 1,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "vue",
+          "version": "4.3.7",
+          "ecosystem": "go",
+          "epssScore": 0.6324417527836425
+        },
+        {
+          "name": "react",
+          "version": "1.6.7",
+          "ecosystem": "pip",
+          "epssScore": 0.29652539965482766
+        }
+      ],
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "id": "32",
+      "name": "ai-mcp-discord",
+      "githubUrl": "https://github.com/user83/mcp-analytics",
+      "stars": 353,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T14:41:51.079Z",
+      "overallRisk": "low",
+      "license": "ISC",
+      "description": "MCP server for oauth integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 2,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "chai",
+          "version": "6.19.2",
+          "ecosystem": "pip",
+          "epssScore": 0.6434279669014692
+        },
+        {
+          "name": "mocha",
+          "version": "6.16.5",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "winston",
+          "version": "3.4.9",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "Communication",
+        "Productivity"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "83",
+      "name": "@mcp-github",
+      "githubUrl": "https://github.com/user48/model-context-oauth",
+      "stars": 394,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T07:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for linear integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 4,
+        "low": 3,
+        "total": 4
+      },
+      "packages": [
+        {
+          "name": "passport",
+          "version": "4.17.10",
+          "ecosystem": "go",
+          "epssScore": 0.8730125279891302
+        },
+        {
+          "name": "cypress",
+          "version": "3.6.5",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "prettier",
+          "version": "8.12.3",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Version Control"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Octokit"
+      ]
+    },
+    {
+      "id": "33",
+      "name": "@modelcontextprotocol-aws",
+      "githubUrl": "https://github.com/user64/ai-mcp-gitlab",
+      "stars": 296,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T18:41:51.079Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for jenkins integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "mocha",
+          "version": "5.7.8",
+          "ecosystem": "pip",
+          "epssScore": 0.7143467568154988
+        },
+        {
+          "name": "passport",
+          "version": "3.9.7",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "pino",
+          "version": "7.10.8",
+          "ecosystem": "go",
+          "epssScore": 0.3148287968139088
+        },
+        {
+          "name": "helmet",
+          "version": "8.6.2",
+          "ecosystem": "pip",
+          "epssScore": 0.47205836097501236
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Python",
+        "Boto3"
+      ]
+    },
+    {
+      "id": "84",
+      "name": "ai-mcp-notion",
+      "githubUrl": "https://github.com/user13/model-context-slack",
+      "stars": 266,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T06:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "MIT",
+      "description": "MCP server for redis integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 4,
+        "low": 3,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "puppeteer",
+          "version": "5.5.5",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "webpack",
+          "version": "3.7.10",
+          "ecosystem": "cargo",
+          "epssScore": 0.8315326499845315
+        },
+        {
+          "name": "pino",
+          "version": "5.11.9",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "winston",
+          "version": "2.20.5",
+          "ecosystem": "cargo",
+          "epssScore": 0.49422495406288397
+        },
+        {
+          "name": "eslint",
+          "version": "4.10.9",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Documentation"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "34",
+      "name": "@modelcontextprotocol-terraform",
+      "githubUrl": "https://github.com/user100/mcp-tool-terraform",
+      "stars": 214,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T03:41:51.079Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for redis integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 1,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "cypress",
+          "version": "8.12.0",
+          "ecosystem": "go",
+          "epssScore": 0.49116647823261017
+        },
+        {
+          "name": "react",
+          "version": "2.14.5",
+          "ecosystem": "go"
+        },
+        {
+          "name": "commander",
+          "version": "4.6.4",
+          "ecosystem": "pip",
+          "epssScore": 0.4469069170041693
+        },
+        {
+          "name": "dotenv",
+          "version": "8.6.6",
+          "ecosystem": "cargo",
+          "epssScore": 0.038060443529105724
+        },
+        {
+          "name": "lodash",
+          "version": "6.12.8",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "HCL"
+      ]
+    },
+    {
+      "id": "85",
+      "name": "mcp-client-mysql",
+      "githubUrl": "https://github.com/user8/mcp-bridge-elasticsearch",
+      "stars": 337,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T21:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for terraform integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 4,
+        "low": 3,
+        "total": 7
+      },
+      "packages": [
+        {
+          "name": "react",
+          "version": "1.19.1",
+          "ecosystem": "go"
+        },
+        {
+          "name": "lodash",
+          "version": "2.4.9",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "mocha",
+          "version": "2.4.1",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Data"
+      ],
+      "technologies": [
+        "TypeScript",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "35",
+      "name": "@mcp-trello",
+      "githubUrl": "https://github.com/user13/ai-mcp-kubernetes",
+      "stars": 322,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T01:41:51.079Z",
+      "overallRisk": "low",
+      "license": "ISC",
+      "description": "MCP server for api integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 2,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "vue",
+          "version": "7.16.5",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "typescript",
+          "version": "6.4.1",
+          "ecosystem": "go",
+          "epssScore": 0.9303898904560548
+        },
+        {
+          "name": "winston",
+          "version": "6.20.2",
+          "ecosystem": "pip",
+          "epssScore": 0.6931135097639851
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "86",
+      "name": "context-protocol-azure",
+      "githubUrl": "https://github.com/user3/mcp-server-analytics",
+      "stars": 442,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T02:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "ISC",
+      "description": "MCP server for slack integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 3,
+        "total": 9
+      },
+      "packages": [
+        {
+          "name": "dotenv",
+          "version": "6.7.1",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "prettier",
+          "version": "5.11.2",
+          "ecosystem": "npm",
+          "epssScore": 0.4270113426979404
+        },
+        {
+          "name": "passport",
+          "version": "6.20.4",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "vue",
+          "version": "1.4.10",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "sequelize",
+          "version": "6.16.7",
+          "ecosystem": "cargo",
+          "epssScore": 0.5633737824169307
+        }
+      ],
+      "categories": [
+        "Development",
+        "Integration"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "36",
+      "name": "@modelcontextprotocol-trello",
+      "githubUrl": "https://github.com/user31/ai-mcp-aws",
+      "stars": 455,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T07:41:51.079Z",
+      "overallRisk": "low",
+      "license": "ISC",
+      "description": "MCP server for confluence integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "prisma",
+          "version": "2.10.7",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "typescript",
+          "version": "6.6.9",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "87",
+      "name": "@modelcontextprotocol-jwt",
+      "githubUrl": "https://github.com/user22/ai-mcp-kubernetes",
+      "stars": 372,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T03:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for slack integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 2,
+        "low": 2,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "eslint",
+          "version": "4.10.7",
+          "ecosystem": "go"
+        },
+        {
+          "name": "mocha",
+          "version": "6.12.5",
+          "ecosystem": "cargo",
+          "epssScore": 0.6095950882961704
+        },
+        {
+          "name": "passport",
+          "version": "7.12.5",
+          "ecosystem": "go",
+          "epssScore": 0.2417809652683031
+        },
+        {
+          "name": "express",
+          "version": "8.6.0",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Security",
+        "Authentication"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "37",
+      "name": "mcp-client-elasticsearch",
+      "githubUrl": "https://github.com/user83/llm-mcp-slack",
+      "stars": 441,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T11:41:51.079Z",
+      "overallRisk": "low",
+      "license": "MIT",
+      "description": "MCP server for gcp integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 2,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "morgan",
+          "version": "4.20.4",
+          "ecosystem": "go"
+        },
+        {
+          "name": "puppeteer",
+          "version": "4.5.0",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Search"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "88",
+      "name": "llm-mcp-jenkins",
+      "githubUrl": "https://github.com/user47/model-context-elasticsearch",
+      "stars": 311,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T16:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "Apache-2.0",
+      "description": "MCP server for travis integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 2,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "babel",
+          "version": "5.0.0",
+          "ecosystem": "pip",
+          "epssScore": 0.19189623264405564
+        },
+        {
+          "name": "dotenv",
+          "version": "7.13.8",
+          "ecosystem": "cargo",
+          "epssScore": 0.02595484453892728
+        },
+        {
+          "name": "sequelize",
+          "version": "2.2.0",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "puppeteer",
+          "version": "2.2.3",
+          "ecosystem": "pip",
+          "epssScore": 0.17109517528337195
+        },
+        {
+          "name": "cors",
+          "version": "8.17.10",
+          "ecosystem": "go",
+          "epssScore": 0.10267923107097462
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "CI/CD"
+      ],
+      "technologies": [
+        "Java",
+        "Groovy"
+      ]
+    },
+    {
+      "id": "38",
+      "name": "@modelcontextprotocol-github",
+      "githubUrl": "https://github.com/user12/context-protocol-travis",
+      "stars": 25,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T23:41:51.079Z",
+      "overallRisk": "low",
+      "license": "ISC",
+      "description": "MCP server for gcp integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 2,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "winston",
+          "version": "3.13.10",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "cors",
+          "version": "5.5.4",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Version Control"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Octokit"
+      ]
+    },
+    {
+      "id": "89",
+      "name": "mcp-server-aws",
+      "githubUrl": "https://github.com/user45/ai-mcp-travis",
+      "stars": 477,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T11:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "MIT",
+      "description": "MCP server for azure integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 2,
+        "low": 2,
+        "total": 4
+      },
+      "packages": [
+        {
+          "name": "babel",
+          "version": "7.16.2",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "puppeteer",
+          "version": "6.4.0",
+          "ecosystem": "npm",
+          "epssScore": 0.1341417477505671
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Python",
+        "Boto3"
+      ]
+    },
+    {
+      "id": "39",
+      "name": "model-context-redis",
+      "githubUrl": "https://github.com/user35/mcp-bridge-github",
+      "stars": 361,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T17:41:51.079Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for terraform integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 2,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "cypress",
+          "version": "8.7.7",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "commander",
+          "version": "5.2.5",
+          "ecosystem": "go"
+        },
+        {
+          "name": "cors",
+          "version": "6.3.3",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "jest",
+          "version": "3.6.2",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "commander",
+          "version": "4.10.8",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Caching"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Redis"
+      ]
+    },
+    {
+      "id": "90",
+      "name": "context-protocol-kafka",
+      "githubUrl": "https://github.com/user5/modelcontextprotocol-gitlab",
+      "stars": 311,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T00:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "MIT",
+      "description": "MCP server for discord integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 4,
+        "low": 1,
+        "total": 4
+      },
+      "packages": [
+        {
+          "name": "vue",
+          "version": "5.15.0",
+          "ecosystem": "go",
+          "epssScore": 0.7310956611027453
+        },
+        {
+          "name": "helmet",
+          "version": "5.19.3",
+          "ecosystem": "pip",
+          "epssScore": 0.7108016248860866
+        }
+      ],
+      "categories": [
+        "Data",
+        "Messaging"
+      ],
+      "technologies": [
+        "Java",
+        "Kafka"
+      ]
+    },
+    {
+      "id": "40",
+      "name": "mcp-tool-confluence",
+      "githubUrl": "https://github.com/user77/mcp-gcp",
+      "stars": 305,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T05:41:51.079Z",
+      "overallRisk": "low",
+      "license": "Apache-2.0",
+      "description": "MCP server for kubernetes integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 2,
+        "total": 3
+      },
+      "packages": [
+        {
+          "name": "jsonwebtoken",
+          "version": "8.10.4",
+          "ecosystem": "pip",
+          "epssScore": 0.5101807560540899
+        },
+        {
+          "name": "typescript",
+          "version": "7.10.1",
+          "ecosystem": "pip",
+          "epssScore": 0.6579662887466082
+        },
+        {
+          "name": "mocha",
+          "version": "3.5.3",
+          "ecosystem": "npm",
+          "epssScore": 0.2793912530165224
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Documentation"
+      ],
+      "technologies": [
+        "Java",
+        "Spring"
+      ]
+    },
+    {
+      "id": "91",
+      "name": "llm-mcp-monitoring",
+      "githubUrl": "https://github.com/user22/mcp-bridge-notion",
+      "stars": 63,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T10:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for monitoring integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 2,
+        "low": 1,
+        "total": 9
+      },
+      "packages": [
+        {
+          "name": "typescript",
+          "version": "8.19.10",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "cypress",
+          "version": "5.20.3",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "pino",
+          "version": "6.17.6",
+          "ecosystem": "npm",
+          "epssScore": 0.7983078831647076
+        },
+        {
+          "name": "sinon",
+          "version": "2.14.1",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "webpack",
+          "version": "7.2.7",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "Observability",
+        "DevOps"
+      ],
+      "technologies": [
+        "Go",
+        "Prometheus"
+      ]
+    },
+    {
+      "id": "41",
+      "name": "llm-mcp-auth",
+      "githubUrl": "https://github.com/user59/mcp-notion",
+      "stars": 18,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T13:41:51.079Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for trello integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "morgan",
+          "version": "8.4.10",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "pino",
+          "version": "8.10.8",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "chai",
+          "version": "7.4.4",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "Security",
+        "Authentication"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "92",
+      "name": "ai-mcp-logging",
+      "githubUrl": "https://github.com/user85/mcp-tool-discord",
+      "stars": 245,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-21T19:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "GPL-3.0",
+      "description": "MCP server for gcp integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 3,
+        "low": 3,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "react",
+          "version": "3.8.4",
+          "ecosystem": "go",
+          "epssScore": 0.8541083445449887
+        },
+        {
+          "name": "prettier",
+          "version": "1.19.9",
+          "ecosystem": "go",
+          "epssScore": 0.34657268226758087
+        },
+        {
+          "name": "angular",
+          "version": "3.9.9",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "winston",
+          "version": "8.6.4",
+          "ecosystem": "npm",
+          "epssScore": 0.3322992960100535
+        },
+        {
+          "name": "helmet",
+          "version": "7.4.9",
+          "ecosystem": "cargo",
+          "epssScore": 0.48777989762909263
+        }
+      ],
+      "categories": [
+        "Observability",
+        "DevOps"
+      ],
+      "technologies": [
+        "Python",
+        "Elasticsearch"
+      ]
+    },
+    {
+      "id": "42",
+      "name": "mcp-bridge-notion",
+      "githubUrl": "https://github.com/user45/model-context-analytics",
+      "stars": 411,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T11:41:51.079Z",
+      "overallRisk": "low",
+      "license": "Apache-2.0",
+      "description": "MCP server for notion integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "dotenv",
+          "version": "5.13.6",
+          "ecosystem": "go",
+          "epssScore": 0.6751666893505164
+        },
+        {
+          "name": "graphql",
+          "version": "1.4.6",
+          "ecosystem": "npm",
+          "epssScore": 0.07547217425194651
+        },
+        {
+          "name": "sinon",
+          "version": "6.4.2",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Documentation"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "93",
+      "name": "mcp-bridge-oauth",
+      "githubUrl": "https://github.com/user3/ai-mcp-monitoring",
+      "stars": 37,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T06:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "GPL-3.0",
+      "description": "MCP server for travis integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 2,
+        "medium": 3,
+        "low": 3,
+        "total": 8
+      },
+      "packages": [
+        {
+          "name": "sequelize",
+          "version": "7.6.2",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "express",
+          "version": "2.10.8",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "express",
+          "version": "4.1.3",
+          "ecosystem": "cargo",
+          "epssScore": 0.1896685713651407
+        }
+      ],
+      "categories": [
+        "Security",
+        "Authentication"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "43",
+      "name": "mcp-server-redis",
+      "githubUrl": "https://github.com/user81/mcp-kubernetes",
+      "stars": 407,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T22:41:51.079Z",
+      "overallRisk": "low",
+      "license": "Apache-2.0",
+      "description": "MCP server for mysql integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 0,
+        "total": 2
+      },
+      "packages": [
+        {
+          "name": "sequelize",
+          "version": "5.2.10",
+          "ecosystem": "cargo"
+        },
+        {
+          "name": "morgan",
+          "version": "8.14.3",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "Database",
+        "Caching"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Redis"
+      ]
+    },
+    {
+      "id": "94",
+      "name": "mcp-server-aws",
+      "githubUrl": "https://github.com/user60/context-protocol-oauth",
+      "stars": 52,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T05:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "Apache-2.0",
+      "description": "MCP server for travis integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 3,
+        "low": 1,
+        "total": 6
+      },
+      "packages": [
+        {
+          "name": "dotenv",
+          "version": "2.17.0",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "jest",
+          "version": "6.4.8",
+          "ecosystem": "cargo",
+          "epssScore": 0.6580675155019305
+        },
+        {
+          "name": "mongoose",
+          "version": "8.2.0",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "commander",
+          "version": "6.6.2",
+          "ecosystem": "pip",
+          "epssScore": 0.37421835514272045
+        },
+        {
+          "name": "commander",
+          "version": "2.5.7",
+          "ecosystem": "go",
+          "epssScore": 0.8142867980115169
+        }
+      ],
+      "categories": [
+        "Cloud",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Python",
+        "Boto3"
+      ]
+    },
+    {
+      "id": "44",
+      "name": "llm-mcp-trello",
+      "githubUrl": "https://github.com/user32/mcp-notion",
+      "stars": 401,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T07:41:51.079Z",
+      "overallRisk": "low",
+      "license": "MIT",
+      "description": "MCP server for kafka integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 1,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "chalk",
+          "version": "6.8.8",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "apollo",
+          "version": "8.0.8",
+          "ecosystem": "go"
+        },
+        {
+          "name": "dotenv",
+          "version": "2.12.2",
+          "ecosystem": "npm"
+        }
+      ],
+      "categories": [
+        "Productivity",
+        "Project Management"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "95",
+      "name": "mcp-client-circleci",
+      "githubUrl": "https://github.com/user78/mcp-tool-logging",
+      "stars": 450,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T22:41:51.079Z",
+      "overallRisk": "medium",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for slack integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 1,
+        "medium": 2,
+        "low": 1,
+        "total": 5
+      },
+      "packages": [
+        {
+          "name": "typescript",
+          "version": "5.1.6",
+          "ecosystem": "npm",
+          "epssScore": 0.5589682549378401
+        },
+        {
+          "name": "sinon",
+          "version": "6.4.5",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "CI/CD"
+      ],
+      "technologies": [
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "id": "45",
+      "name": "mcp-tool-github",
+      "githubUrl": "https://github.com/user73/ai-mcp-ansible",
+      "stars": 353,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T07:41:51.079Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for kubernetes integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 1,
+        "total": 2
+      },
+      "packages": [
+        {
+          "name": "prisma",
+          "version": "7.14.5",
+          "ecosystem": "go",
+          "epssScore": 0.5820550850930423
+        },
+        {
+          "name": "puppeteer",
+          "version": "7.9.2",
+          "ecosystem": "npm",
+          "epssScore": 0.8718832722542612
+        },
+        {
+          "name": "babel",
+          "version": "5.9.9",
+          "ecosystem": "pip"
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Version Control"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Octokit"
+      ]
+    },
+    {
+      "id": "46",
+      "name": "context-protocol-kafka",
+      "githubUrl": "https://github.com/user1/mcp-server-rabbitmq",
+      "stars": 21,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T04:41:51.079Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for ansible integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 2,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "mocha",
+          "version": "1.0.0",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "mocha",
+          "version": "8.19.5",
+          "ecosystem": "pip",
+          "epssScore": 0.8096960659216845
+        },
+        {
+          "name": "winston",
+          "version": "5.6.7",
+          "ecosystem": "go",
+          "epssScore": 0.010186668987160141
+        },
+        {
+          "name": "angular",
+          "version": "5.14.3",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "winston",
+          "version": "1.12.0",
+          "ecosystem": "cargo"
+        }
+      ],
+      "categories": [
+        "Data",
+        "Messaging"
+      ],
+      "technologies": [
+        "Java",
+        "Kafka"
+      ]
+    },
+    {
+      "id": "47",
+      "name": "model-context-docker",
+      "githubUrl": "https://github.com/user60/context-protocol-travis",
+      "stars": 152,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-24T01:41:51.079Z",
+      "overallRisk": "low",
+      "license": "Apache-2.0",
+      "description": "MCP server for analytics integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 1,
+        "total": 2
+      },
+      "packages": [
+        {
+          "name": "cors",
+          "version": "2.18.5",
+          "ecosystem": "cargo",
+          "epssScore": 0.14284712107473457
+        },
+        {
+          "name": "axios",
+          "version": "6.5.8",
+          "ecosystem": "go",
+          "epssScore": 0.25649991893108914
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "Docker"
+      ]
+    },
+    {
+      "id": "48",
+      "name": "mcp-bridge-analytics",
+      "githubUrl": "https://github.com/user100/modelcontextprotocol-filesystem",
+      "stars": 365,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T01:41:51.079Z",
+      "overallRisk": "low",
+      "license": "GPL-3.0",
+      "description": "MCP server for monitoring integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 1,
+        "low": 1,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "pino",
+          "version": "5.6.0",
+          "ecosystem": "pip",
+          "epssScore": 0.4737519444474333
+        },
+        {
+          "name": "bcrypt",
+          "version": "8.16.10",
+          "ecosystem": "go",
+          "epssScore": 0.34227005456391285
+        },
+        {
+          "name": "bcrypt",
+          "version": "2.2.1",
+          "ecosystem": "npm"
+        },
+        {
+          "name": "cors",
+          "version": "5.7.10",
+          "ecosystem": "npm",
+          "epssScore": 0.467623401228684
+        }
+      ],
+      "categories": [
+        "Data",
+        "Analytics"
+      ],
+      "technologies": [
+        "Python",
+        "Pandas"
+      ]
+    },
+    {
+      "id": "49",
+      "name": "llm-mcp-filesystem",
+      "githubUrl": "https://github.com/user81/model-context-ansible",
+      "stars": 132,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-22T05:41:51.079Z",
+      "overallRisk": "low",
+      "license": "BSD-3-Clause",
+      "description": "MCP server for postgres integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "total": 0
+      },
+      "packages": [
+        {
+          "name": "prisma",
+          "version": "5.17.5",
+          "ecosystem": "go"
+        },
+        {
+          "name": "commander",
+          "version": "1.13.9",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "helmet",
+          "version": "1.7.0",
+          "ecosystem": "go"
+        }
+      ],
+      "categories": [
+        "Development",
+        "Storage"
+      ],
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "50",
+      "name": "context-protocol-docker",
+      "githubUrl": "https://github.com/user61/modelcontextprotocol-rabbitmq",
+      "stars": 177,
+      "isOfficial": false,
+      "lastScannedAt": "2025-10-23T01:41:51.079Z",
+      "overallRisk": "low",
+      "license": "MIT",
+      "description": "MCP server for jwt integration and management",
+      "vulnerabilities": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 2,
+        "total": 1
+      },
+      "packages": [
+        {
+          "name": "babel",
+          "version": "6.18.6",
+          "ecosystem": "go"
+        },
+        {
+          "name": "webpack",
+          "version": "5.13.2",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "jest",
+          "version": "4.6.1",
+          "ecosystem": "pip"
+        },
+        {
+          "name": "apollo",
+          "version": "2.3.0",
+          "ecosystem": "go",
+          "epssScore": 0.7628593220898218
+        }
+      ],
+      "categories": [
+        "DevOps",
+        "Infrastructure"
+      ],
+      "technologies": [
+        "Go",
+        "Docker"
+      ]
+    }
+  ]
+}
