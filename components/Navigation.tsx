@@ -49,7 +49,7 @@ export default function Navigation({ currentPath = '/browse', links }: Navigatio
             </div>
             <div className="flex shrink-0 items-center">
               <Link href="/" className="flex items-center gap-1.5">
-                <span className="text-2xl">🛡️</span>
+                <span className="text-2xl">🔒</span>
                 <div className="flex items-start gap-1">
                   <span className="text-xl font-bold text-gray-900 dark:text-white">InspecMCP</span>
                   <span className="text-[10px] font-semibold text-indigo-600 dark:text-indigo-400">BETA</span>

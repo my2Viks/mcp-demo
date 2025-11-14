@@ -46,7 +46,7 @@ export default function PublicHeader({
       <nav aria-label="Global" className="flex items-center justify-between p-6 lg:px-8">
         <div className="flex lg:flex-1">
           <Link href="/" className="-m-1.5 p-1.5 flex items-center gap-1.5">
-            <span className="text-2xl">🛡️</span>
+            <span className="text-2xl">🔒</span>
             <div className="flex items-start gap-1">
               <span className="text-xl font-bold text-gray-900 dark:text-white">InspecMCP</span>
               <span className="text-[10px] font-semibold text-indigo-600 dark:text-indigo-400">BETA</span>
@@ -117,7 +117,7 @@ export default function PublicHeader({
         <DialogPanel className="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10 dark:bg-gray-900 dark:sm:ring-gray-100/10">
           <div className="flex items-center justify-between">
             <Link href="/" className="-m-1.5 p-1.5 flex items-center gap-1.5">
-              <span className="text-2xl">🛡️</span>
+              <span className="text-2xl">🔒</span>
               <div className="flex items-start gap-1">
                 <span className="text-xl font-bold text-gray-900 dark:text-white">InspecMCP</span>
                 <span className="text-[10px] font-semibold text-indigo-600 dark:text-indigo-400">BETA</span>
